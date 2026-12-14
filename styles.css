@@ -152,7 +152,13 @@ h1{
 
 .side{ padding: 16px 16px 18px; }
 
-.kv{ display:flex; flex-direction:column; gap: 10px; margin-top: 12px; }
+.contactCard{ display:flex; }
+
+.contactCard .side{ display:flex; flex:1; flex-direction:column; }
+
+.contactCard .kv{ display:flex; flex:1; align-items:center; margin-top:0; }
+
+.contactCard .btn{ width:100%; justify-content:center; }
 
 .row{
   padding: 12px 0;
